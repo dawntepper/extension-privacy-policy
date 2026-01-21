@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hughes Bookmarks Extension - Privacy Policy</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f9fafb;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin-bottom: 8px;
+      color: #111;
+    }
+    .last-updated {
+      font-size: 0.875rem;
+      color: #666;
+      margin-bottom: 32px;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 32px;
+      margin-bottom: 16px;
+      color: #111;
+    }
+    p {
+      margin-bottom: 16px;
+      color: #444;
+    }
+    ul {
+      margin-left: 24px;
+      margin-bottom: 16px;
+    }
+    li {
+      margin-bottom: 12px;
+      color: #444;
+    }
+    li strong {
+      color: #111;
+    }
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .divider {
+      border-top: 1px solid #e5e7eb;
+      margin-top: 32px;
+      padding-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Hughes Bookmarks Extension - Privacy Policy</h1>
+      <p class="last-updated">Last updated: January 21, 2026</p>
+    </header>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p>
+        This privacy policy applies specifically to the Hughes Bookmarks browser extension ("the Extension"). 
+        The Extension allows users to save bookmarks directly to their Hughes account with one click.
+      </p>
+      <p>
+        <strong>Single Purpose:</strong> The Hughes Bookmarks extension exists solely to help users save and organize web bookmarks to their Hughes account.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Data We Collect</h2>
+      <p>The Extension collects only the minimum data necessary to save bookmarks:</p>
+      <ul>
+        <li><strong>Page URL:</strong> The URL of the page you choose to save</li>
+        <li><strong>Page Title:</strong> The title of the page you choose to save</li>
+        <li><strong>Page Description:</strong> Meta description from the page (if available)</li>
+        <li><strong>User-provided Keywords:</strong> Optional tags you add when saving</li>
+        <li><strong>Authentication Token:</strong> Stored locally to keep you signed in</li>
+      </ul>
+      <p>
+        <strong>We do NOT collect:</strong> browsing history, personal information, cookies from other sites, 
+        keystrokes, form data, or any data from pages you don't explicitly save.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Permission Justifications</h2>
+      <p>The Extension requires the following permissions, each essential to its bookmark-saving functionality:</p>
+      <ul>
+        <li>
+          <strong>activeTab:</strong> Accesses the current tab's URL and title ONLY when you click the extension icon or use the context menu to save a bookmark. 
+          We cannot and do not access tabs you haven't explicitly chosen to save.
+        </li>
+        <li>
+          <strong>alarms:</strong> Schedules background sync for bookmarks saved while offline. 
+          When your connection is restored, queued bookmarks are automatically synced to your account.
+        </li>
+        <li>
+          <strong>contextMenus:</strong> Creates a "Save to Hughes" option in the right-click context menu, 
+          providing a convenient alternative method to save bookmarks from any webpage or link.
+        </li>
+        <li>
+          <strong>host_permissions (gethughes.io):</strong> Required to communicate with Hughes API servers to save bookmarks, 
+          retrieve your layouts, and sync offline bookmarks. Also used to capture your authentication token when you sign in on the Hughes website.
+        </li>
+        <li>
+          <strong>notifications:</strong> Displays brief confirmation notifications when a bookmark is saved or when an error occurs. 
+          Notifications can be disabled in extension settings. We never use notifications for marketing.
+        </li>
+        <li>
+          <strong>storage:</strong> Stores your preferences (default layout, notification settings), authentication token, 
+          and queued bookmarks for offline support locally in Chrome's secure storage. Data remains on your device.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. How We Use Your Data</h2>
+      <p>Data collected by the Extension is used exclusively to:</p>
+      <ul>
+        <li>Save bookmarks to your Hughes account</li>
+        <li>Display your layouts for bookmark organization</li>
+        <li>Queue bookmarks when offline and sync when connection is restored</li>
+        <li>Remember your preferences (default layout, notification settings)</li>
+      </ul>
+      <p>
+        We do NOT use your data for advertising, analytics, or any purpose unrelated to bookmark saving.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Data Storage & Security</h2>
+      <ul>
+        <li><strong>Local Storage:</strong> Authentication tokens and preferences are stored locally in Chrome's secure storage API</li>
+        <li><strong>Server Storage:</strong> Saved bookmarks are transmitted securely (HTTPS) to Hughes servers hosted on Supabase</li>
+        <li><strong>Encryption:</strong> All data transmission uses TLS encryption</li>
+        <li><strong>No Third-Party Sharing:</strong> We never sell or share your data with third parties</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Remote Code Policy</h2>
+      <p>
+        The Hughes Bookmarks extension does NOT use any remote code. All extension functionality is contained 
+        within the extension package downloaded from the Chrome Web Store. The extension only makes API calls 
+        to Hughes servers to save and retrieve bookmark data—no executable code is ever downloaded or executed remotely.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Data Usage Compliance</h2>
+      <p>We certify that the Hughes Bookmarks extension complies with the Chrome Web Store Developer Program Policies:</p>
+      <ul>
+        <li>We only collect data necessary for the extension's core bookmark-saving functionality</li>
+        <li>We do not sell user data to third parties</li>
+        <li>We do not use data for purposes unrelated to the extension's single purpose</li>
+        <li>We do not use data for creditworthiness or lending purposes</li>
+        <li>We do not use data for personalized advertising</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>8. Your Rights</h2>
+      <p>You have the right to:</p>
+      <ul>
+        <li><strong>Access:</strong> View all bookmarks saved to your Hughes account</li>
+        <li><strong>Delete:</strong> Remove any or all bookmarks from your account</li>
+        <li><strong>Export:</strong> Download your bookmark data</li>
+        <li><strong>Revoke Access:</strong> Sign out of the extension or uninstall it at any time</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>9. Contact</h2>
+      <p>For privacy-related questions or concerns about the Hughes Bookmarks extension, contact us at:</p>
+      <p><strong>Email:</strong> hughesbookmarks@gmail.com</p>
+    </section>
+
+    <section class="divider">
+      <p>
+        This privacy policy applies exclusively to the Hughes Bookmarks browser extension and is separate from the Hughes web application privacy policy.
+      </p>
+    </section>
+  </div>
+</body>
+</html>
